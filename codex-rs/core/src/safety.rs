@@ -15,8 +15,7 @@ use codex_utils_absolute_path::AbsolutePathBuf;
 
 const PATCH_REJECTED_OUTSIDE_PROJECT_REASON: &str =
     "writing outside of the project; rejected by user approval settings";
-const PATCH_REJECTED_READ_ONLY_REASON: &str =
-    "writing is blocked because the effective filesystem sandbox is read-only \
+const PATCH_REJECTED_READ_ONLY_REASON: &str = "writing is blocked because the effective filesystem sandbox is read-only \
      and has no writable roots; user config may have been restricted by \
      managed/cloud requirements or project trust";
 
